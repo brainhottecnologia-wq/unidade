@@ -57,7 +57,7 @@ export default function Login() {
           <div className="w-20 h-20 rounded-2xl bg-white flex items-center justify-center mx-auto mb-4 overflow-hidden shadow-sm">
             <img src={logo} alt="Logo" className="w-16 h-16 object-contain" />
           </div>
-          <h1 className="font-display font-bold text-2xl">Unidade</h1>
+          <h1 className="font-display font-bold text-2xl">Gestão de eventos</h1>
           <p className="text-sm text-muted-foreground mt-1">
             Sistema de Gestão de Eventos
           </p>
