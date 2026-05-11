@@ -1,0 +1,1 @@
+ALTER TABLE public.evento_checklist_pais DROP COLUMN IF EXISTS convidados_ate3;

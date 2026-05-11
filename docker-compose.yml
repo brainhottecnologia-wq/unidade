@@ -1,0 +1,15 @@
+version: '3.8'
+
+services:
+  unidade:
+    image: brainhot/tecunidade:latest
+    container_name: unidade
+    restart: unless-stopped
+
+    ports:
+      - "3081:80"
+
+    environment:
+      - VITE_SUPABASE_URL=${VITE_SUPABASE_URL}
+      - VITE_SUPABASE_PUBLISHABLE_KEY=${VITE_SUPABASE_PUBLISHABLE_KEY}
+      - VITE_SUPABASE_PROJECT_ID=${VITE_SUPABASE_PROJECT_ID}

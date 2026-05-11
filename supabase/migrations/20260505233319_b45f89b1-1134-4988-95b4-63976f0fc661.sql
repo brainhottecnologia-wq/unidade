@@ -1,0 +1,1 @@
+ALTER TABLE public.eventos DROP COLUMN ate_3_anos;

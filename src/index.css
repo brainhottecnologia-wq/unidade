@@ -1,0 +1,208 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 140 20% 98%;
+    --foreground: 145 18% 14%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 145 18% 14%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 145 18% 14%;
+
+    /* VERDE PRINCIPAL */
+    --primary: 142 72% 38%;
+    --primary-foreground: 0 0% 100%;
+
+    /* VERDE SECUNDÁRIO */
+    --secondary: 145 45% 48%;
+    --secondary-foreground: 0 0% 100%;
+
+    /* CINZAS/NEUTROS */
+    --muted: 140 15% 94%;
+    --muted-foreground: 145 8% 42%;
+
+    /* DETALHES */
+    --accent: 145 65% 55%;
+    --accent-foreground: 0 0% 100%;
+
+    --success: 145 65% 42%;
+    --success-foreground: 0 0% 100%;
+
+    --destructive: 0 75% 55%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 140 12% 88%;
+    --input: 140 12% 86%;
+    --ring: 142 72% 38%;
+
+    --radius: 0.75rem;
+
+    /* SIDEBAR */
+    --sidebar-background: 145 22% 14%;
+    --sidebar-foreground: 140 12% 88%;
+
+    --sidebar-primary: 142 72% 38%;
+    --sidebar-primary-foreground: 0 0% 100%;
+
+    --sidebar-accent: 145 18% 20%;
+    --sidebar-accent-foreground: 140 12% 92%;
+
+    --sidebar-border: 145 16% 24%;
+    --sidebar-ring: 142 72% 38%;
+
+    --font-display: 'Nunito', sans-serif;
+    --font-body: 'Plus Jakarta Sans', sans-serif;
+
+    /* STATUS */
+    --status-lead: 145 60% 52%;
+    --status-pre-reserva: 160 55% 45%;
+    --status-confirmado: 145 65% 40%;
+    --status-realizado: 135 45% 35%;
+    --status-cancelado: 0 75% 55%;
+    --status-bloqueio: 0 0% 65%;
+  }
+
+  .dark {
+    --background: 145 20% 8%;
+    --foreground: 140 12% 92%;
+
+    --card: 145 18% 12%;
+    --card-foreground: 140 12% 92%;
+
+    --popover: 145 18% 12%;
+    --popover-foreground: 140 12% 92%;
+
+    --primary: 142 72% 45%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 145 45% 40%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 145 12% 16%;
+    --muted-foreground: 140 8% 65%;
+
+    --accent: 145 55% 45%;
+    --accent-foreground: 0 0% 100%;
+
+    --success: 145 60% 45%;
+    --success-foreground: 0 0% 100%;
+
+    --destructive: 0 70% 50%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 145 10% 20%;
+    --input: 145 10% 22%;
+    --ring: 142 72% 45%;
+
+    --sidebar-background: 145 24% 10%;
+    --sidebar-foreground: 140 10% 82%;
+
+    --sidebar-primary: 142 72% 45%;
+    --sidebar-primary-foreground: 0 0% 100%;
+
+    --sidebar-accent: 145 18% 16%;
+    --sidebar-accent-foreground: 140 10% 88%;
+
+    --sidebar-border: 145 14% 18%;
+    --sidebar-ring: 142 72% 45%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-display);
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-body {
+    font-family: var(--font-body);
+  }
+
+  /* GRADIENTE PRINCIPAL VERDE */
+  .gradient-primary {
+    background: linear-gradient(
+      135deg,
+      hsl(142 72% 38%),
+      hsl(145 68% 48%)
+    );
+  }
+
+  /* GRADIENTE SECUNDÁRIO */
+  .gradient-secondary {
+    background: linear-gradient(
+      135deg,
+      hsl(145 45% 40%),
+      hsl(145 50% 55%)
+    );
+  }
+
+  /* GRADIENTE DETALHES */
+  .gradient-warm {
+    background: linear-gradient(
+      135deg,
+      hsl(142 72% 38%),
+      hsl(145 65% 55%)
+    );
+  }
+
+  .shadow-card {
+    box-shadow:
+      0 1px 3px hsl(145 20% 10% / 0.06),
+      0 4px 12px hsl(145 20% 10% / 0.04);
+  }
+
+  .shadow-card-hover {
+    box-shadow:
+      0 4px 12px hsl(145 20% 10% / 0.08),
+      0 8px 24px hsl(145 20% 10% / 0.06);
+  }
+
+  .status-lead {
+    background-color: hsl(var(--status-lead));
+    color: hsl(0 0% 100%);
+  }
+
+  .status-pre-reserva {
+    background-color: hsl(var(--status-pre-reserva));
+    color: hsl(0 0% 100%);
+  }
+
+  .status-confirmado {
+    background-color: hsl(var(--status-confirmado));
+    color: hsl(0 0% 100%);
+  }
+
+  .status-realizado {
+    background-color: hsl(var(--status-realizado));
+    color: hsl(0 0% 100%);
+  }
+
+  .status-cancelado {
+    background-color: hsl(var(--status-cancelado));
+    color: hsl(0 0% 100%);
+  }
+}

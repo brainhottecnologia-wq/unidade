@@ -1,0 +1,1 @@
+ALTER TABLE public.eventos ADD COLUMN IF NOT EXISTS garcons_extras integer NOT NULL DEFAULT 0;

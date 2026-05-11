@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>unidade - Gestão de Eventos Infantis</title>
+    <meta name="description" content="Sistema de agendamento e gestão de eventos infantis da unidade. Agende festas, controle convidados e acompanhe tudo em um só lugar.">
+    <meta name="author" content="unidade" />
+    <meta name="theme-color" content="#1F1A2E" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="unidade" />
+    <link rel="apple-touch-icon" href="/pwa-192x192.png" />
+
+    
+    
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta property="og:title" content="unidade - Gestão de Eventos Infantis">
+  <meta name="twitter:title" content="unidade - Gestão de Eventos Infantis">
+  <meta property="og:description" content="Sistema de agendamento e gestão de eventos infantis da unidade. Agende festas, controle convidados e acompanhe tudo em um só lugar.">
+  <meta name="twitter:description" content="Sistema de agendamento e gestão de eventos infantis da unidade. Agende festas, controle convidados e acompanhe tudo em um só lugar.">
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <meta property="og:image" content="https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/41cafc0e-3672-4f28-bfa8-6095105a1f6f/id-preview-7096c6ce--06d804ae-f126-4ba8-8693-f89485b0fa7a.lovable.app-1773961087795.png">
+  <meta name="twitter:image" content="https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/41cafc0e-3672-4f28-bfa8-6095105a1f6f/id-preview-7096c6ce--06d804ae-f126-4ba8-8693-f89485b0fa7a.lovable.app-1773961087795.png">
+</head>
+
+  <body>
+    <div id="root"></div>
+    <script>
+      (function () {
+        var currentVersion = "2026-05-07-html-cache-guard-1";
+        var storageKey = "unidade-app-version";
+        var reloadKey = "unidade-html-guard-reload-" + currentVersion;
+
+        try {
+          var storedVersion = window.localStorage.getItem(storageKey);
+          if (storedVersion !== currentVersion && !window.sessionStorage.getItem(reloadKey)) {
+            window.sessionStorage.setItem(reloadKey, "true");
+            window.localStorage.setItem(storageKey, currentVersion);
+            var url = new URL(window.location.href);
+            url.searchParams.set("v", currentVersion);
+            window.location.replace(url.toString());
+            return;
+          }
+          window.localStorage.setItem(storageKey, currentVersion);
+        } catch (error) {
+          console.warn("Falha ao reconciliar versão local", error);
+        }
+      })();
+    </script>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,1 @@
+ALTER TABLE public.eventos ADD COLUMN IF NOT EXISTS bebidas_extras text[] NOT NULL DEFAULT '{}'::text[];
